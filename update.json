@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.84.apk",
-    "versionCode":  84,
-    "versionName":  "1.84",
-    "notes":  "修复安装：改用系统安装器 ACTION_VIEW，下载完成后会弹出系统安装界面"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.85.apk",
+    "versionCode":  85,
+    "versionName":  "1.85",
+    "notes":  "完全全屏：内容延伸到状态栏/挖孔区，不留黑边"
 }
