@@ -1,0 +1,6 @@
+{
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.00.apk",
+    "versionCode":  100,
+    "versionName":  "2.00",
+    "notes":  "网页与手机播放降载；自适应帧预算（低帧率自动限帧）"
+}
