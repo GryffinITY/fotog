@@ -1,0 +1,6 @@
+{
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.72.apk",
+    "versionCode":  72,
+    "versionName":  "1.72",
+    "notes":  "更新推送改版本化清单：国内 jsDelivr 直连、缓存免疫"
+}
