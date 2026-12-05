@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.81.apk",
-    "versionCode":  81,
-    "versionName":  "1.81",
-    "notes":  "胶囊更紧凑+长文滚动；DIP/工艺滑杆缩短；双击不再复位缩放；进度弧12点顺时针按百分比"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.82.apk",
+    "versionCode":  82,
+    "versionName":  "1.82",
+    "notes":  "退出弹窗恢复；沉浸全屏；锁定横屏；更新时收起提示；顶栏分组；DIP/工艺滑杆缩短；性能优化"
 }
