@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://github.com/GryffinITY/fotog/releases/download/v1.66/FOToG_v1.66.apk",
-    "versionCode":  66,
-    "versionName":  "1.66",
-    "notes":  "1. 长按 ↻ 只弹原生清单地址对话框\n2. 更新横幅新增复制清单地址；点立即更新自动复制"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.67.apk",
+    "versionCode":  67,
+    "versionName":  "1.67",
+    "notes":  "1. 删除重复的检查更新按钮\n2. 多线路清单（jsDelivr 优先）\n3. 更新胶囊动画 + 正在保存提示\n4. 保存时按钮收缩动画"
 }
