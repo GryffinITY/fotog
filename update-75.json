@@ -1,0 +1,6 @@
+{
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_latest.apk",
+    "versionCode":  75,
+    "versionName":  "1.75",
+    "notes":  "更新地址改为固定链接：只需设置一次，此后每版自动生效"
+}
