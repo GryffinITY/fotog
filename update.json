@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.98.apk",
-    "versionCode":  98,
-    "versionName":  "1.98",
-    "notes":  "耗电优化：按需常亮、后台停渲染、WebView 后台暂停"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.99.apk",
+    "versionCode":  99,
+    "versionName":  "1.99",
+    "notes":  "平板顶栏恢复文字按钮；手机仍图标化"
 }
