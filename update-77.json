@@ -1,6 +1,7 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_latest.apk",
-    "versionCode":  77,
-    "versionName":  "1.77",
-    "notes":  "检查更新提速：只探下一版本，没有就立即回「已是最新版本」"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.0-2612.apk",
+    "notes":  "2.0.0-2612：新增浅色/白色主题；版本号新方案；性能与耗电优化",
+    "versionCode":  20000,
+    "versionName":  "2.0.0-2612",
+    "rel":  1
 }
