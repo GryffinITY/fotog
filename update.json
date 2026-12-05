@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://github.com/GryffinITY/fotog/releases/download/v1.63/FOToG_v1.63.apk",
-    "versionCode":  63,
-    "versionName":  "1.63",
-    "notes":  "1. 移动端播放条改为视频播放器式，展开不挤占预览\n2. 新增全屏预览（全屏可框选裁剪 + 导出该范围）\n3. 缩放条并入播放控件"
+    "apkUrl":  "https://github.com/GryffinITY/fotog/releases/download/v1.64/FOToG_v1.64.apk",
+    "versionCode":  64,
+    "versionName":  "1.64",
+    "notes":  "1. 设置面板：保存位置/强调色/主题收进 ⚙，导出按钮更顺手\n2. 检查更新时显示进行中弹窗\n3. 移动端播放条与全屏预览"
 }
