@@ -1,0 +1,7 @@
+{
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.3-2612.apk",
+    "notes":  "2.0.3-2612：画幅回退原版（不干预内联尺寸），按稳定外层等比铺满、长边占满；播放不再改变渲染分辨率",
+    "versionCode":  20003,
+    "versionName":  "2.0.3-2612",
+    "rel":  7
+}
