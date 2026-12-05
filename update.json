@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://github.com/GryffinITY/fotog/releases/download/v1.64/FOToG_v1.64.apk",
-    "versionCode":  64,
-    "versionName":  "1.64",
-    "notes":  "1. 设置面板：保存位置/强调色/主题收进 ⚙，导出按钮更顺手\n2. 检查更新时显示进行中弹窗\n3. 移动端播放条与全屏预览"
+    "apkUrl":  "https://github.com/GryffinITY/fotog/releases/download/v1.65/FOToG_v1.65.apk",
+    "versionCode":  65,
+    "versionName":  "1.65",
+    "notes":  "1. 检查更新提示改到顶栏（不弹窗）\n2. 顶栏控件对调：↻/⚙ 靠左，导出键靠右\n3. 比例/信息右侧上下排布\n4. 全屏真正铺满整屏"
 }
