@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.86.apk",
-    "versionCode":  86,
-    "versionName":  "1.86",
-    "notes":  "胶囊在工具栏最左（超长滚动）；DIP/工艺名称左对齐"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.87.apk",
+    "versionCode":  87,
+    "versionName":  "1.87",
+    "notes":  "胶囊在工具栏最左（超长滚动）；DIP/工艺 左对齐与其它类一致"
 }
