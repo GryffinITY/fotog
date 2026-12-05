@@ -1,6 +1,7 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.83.apk",
-    "versionCode":  83,
-    "versionName":  "1.83",
-    "notes":  "胶囊悬浮不占位（顶栏保持一行）；DIP/工艺参数排版与其他四类一致"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.0-2612.apk",
+    "notes":  "2.0.0-2612：新增浅色/白色主题；版本号新方案；性能与耗电优化",
+    "versionCode":  20000,
+    "versionName":  "2.0.0-2612",
+    "rel":  1
 }
