@@ -1,6 +1,6 @@
 {
     "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_latest.apk",
-    "versionCode":  80,
-    "versionName":  "1.80",
-    "notes":  "修复竖屏问题（恢复 fullSensor 方向）；更新无黑框"
+    "versionCode":  81,
+    "versionName":  "1.81",
+    "notes":  "胶囊紧凑+长文滚动；DIP/工艺滑杆缩短；双击不回缩；进度弧12点顺时针"
 }
