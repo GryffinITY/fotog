@@ -1,6 +1,7 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.95.apk",
-    "versionCode":  95,
-    "versionName":  "1.95",
-    "notes":  "规则说明改为ⓘ弹窗；修复预设码打不开/离屏问题"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.0-2612.apk",
+    "notes":  "2.0.0-2612：新增浅色/白色主题；版本号新方案；性能与耗电优化",
+    "versionCode":  20000,
+    "versionName":  "2.0.0-2612",
+    "rel":  1
 }
