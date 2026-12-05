@@ -1,6 +1,6 @@
 {
     "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.0-2612.apk",
-    "notes":  "版本号新方案 2.0.0-2612（主.功能.修补-年月）；更新可直达最新",
+    "notes":  "2.0.0-2612：新增浅色/白色主题；版本号新方案；性能与耗电优化",
     "versionCode":  20000,
     "versionName":  "2.0.0-2612",
     "rel":  1
