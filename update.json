@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.83.apk",
-    "versionCode":  83,
-    "versionName":  "1.83",
-    "notes":  "胶囊悬浮不占位（顶栏保持一行）；DIP/工艺参数排版与其他四类一致"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.84.apk",
+    "versionCode":  84,
+    "versionName":  "1.84",
+    "notes":  "修复安装：改用系统安装器 ACTION_VIEW，下载完成后会弹出系统安装界面"
 }
