@@ -1,6 +1,6 @@
 {
     "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.0-2612.apk",
-    "notes":  "2.0.0-2612：浅色主题；规则说明重写；多源合成隐藏交换A/B；性能耗电优化",
+    "notes":  "2.0.0-2612：双击还原全部（含图片+确认弹窗）；浅色主题；规则说明重写；多源隐藏交换A/B；性能耗电优化",
     "versionCode":  20000,
     "versionName":  "2.0.0-2612",
     "rel":  1
