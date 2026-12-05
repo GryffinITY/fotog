@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.69.apk",
-    "versionCode":  69,
-    "versionName":  "1.69",
-    "notes":  "1. 检查更新统一走原生中心（去重复）\n2. 下载提示进胶囊\n3. 预览区单击展开/收起控件、双击暂停特效播放"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.70.apk",
+    "versionCode":  70,
+    "versionName":  "1.70",
+    "notes":  "清单改为 @latest，更新推送恢复"
 }
