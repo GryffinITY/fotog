@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.87.apk",
-    "versionCode":  87,
-    "versionName":  "1.87",
-    "notes":  "胶囊在工具栏最左（超长滚动）；DIP/工艺 左对齐与其它类一致"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.88.apk",
+    "versionCode":  88,
+    "versionName":  "1.88",
+    "notes":  "图片展示二级栏目（源图/目标图）；长按图片展示切换合成模式；胶囊填充式进度"
 }
