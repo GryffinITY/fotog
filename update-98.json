@@ -1,6 +1,7 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.98.apk",
-    "versionCode":  98,
-    "versionName":  "1.98",
-    "notes":  "耗电优化：按需常亮、后台停渲染、WebView 后台暂停"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.0-2612.apk",
+    "notes":  "2.0.0-2612：新增浅色/白色主题；版本号新方案；性能与耗电优化",
+    "versionCode":  20000,
+    "versionName":  "2.0.0-2612",
+    "rel":  1
 }
