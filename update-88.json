@@ -1,6 +1,7 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.88.apk",
-    "versionCode":  88,
-    "versionName":  "1.88",
-    "notes":  "图片展示二级栏目（源图/目标图）；长按图片展示切换合成模式；胶囊填充式进度"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.0-2612.apk",
+    "notes":  "2.0.0-2612：新增浅色/白色主题；版本号新方案；性能与耗电优化",
+    "versionCode":  20000,
+    "versionName":  "2.0.0-2612",
+    "rel":  1
 }
