@@ -1,6 +1,6 @@
 {
     "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_latest.apk",
-    "versionCode":  77,
-    "versionName":  "1.77",
-    "notes":  "检查更新提速：只探下一版本，没有就立即回「已是最新版本」"
+    "versionCode":  78,
+    "versionName":  "1.78",
+    "notes":  "网页/桌面端播放时保持满分辨率，预览不再缩放跳动"
 }
