@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.91.apk",
-    "versionCode":  91,
-    "versionName":  "1.91",
-    "notes":  "胶囊新增动画计算中提示；预设码可系统分享（微信/QQ）实现零账号跨设备"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.92.apk",
+    "versionCode":  92,
+    "versionName":  "1.92",
+    "notes":  "退出弹窗点空白取消；胶囊动画计算中；预设码系统分享"
 }
