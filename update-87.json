@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.0-2612-r3.apk",
-    "notes":  "2.0.0-2612：开屏/页脚版本号自动同步；信息栏省略滚播；双击还原全部；浅色主题；规则说明重写",
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.0-2612-r4.apk",
+    "notes":  "2.0.0-2612：修复手机预览拉伸（等比适配+object-fit）；开屏版本号同步；信息栏滚播；双击还原全部；浅色主题",
     "versionCode":  20000,
     "versionName":  "2.0.0-2612",
     "rel":  1
