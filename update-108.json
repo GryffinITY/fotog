@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.5-2612.apk",
-    "notes":  "2.0.5-2612：预览画布回归 1.38（删除所有内联尺寸干预），显示按浏览器等比缩放",
-    "versionCode":  20005,
-    "versionName":  "2.0.5-2612",
-    "rel":  9
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.6-2612.apk",
+    "notes":  "2.0.6-2612：预览画布尺寸对齐 1.38；不同分辨率源/目标测试通过（等比适配不拉伸）",
+    "versionCode":  20006,
+    "versionName":  "2.0.6-2612",
+    "rel":  10
 }
