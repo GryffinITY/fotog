@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.74.apk",
-    "versionCode":  74,
-    "versionName":  "1.74",
-    "notes":  "检查更新恢复应用内提示；更新弹窗的地址请填 APK 直链（不是 JSON）"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_latest.apk",
+    "versionCode":  75,
+    "versionName":  "1.75",
+    "notes":  "更新地址改为固定链接：只需设置一次，此后每版自动生效"
 }
