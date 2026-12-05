@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.72.apk",
-    "versionCode":  72,
-    "versionName":  "1.72",
-    "notes":  "更新推送改版本化清单：国内 jsDelivr 直连、缓存免疫"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.73.apk",
+    "versionCode":  73,
+    "versionName":  "1.73",
+    "notes":  "侧边栏横向滑杆全部缩短：右侧留白给右手拇指"
 }
