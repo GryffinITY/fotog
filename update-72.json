@@ -1,6 +1,6 @@
 {
     "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.6-2612.apk",
-    "notes":  "2.0.6-2612：预览画布尺寸对齐 1.38（宽屏留出比例栏位、恢复原 max-height），比例正确不压栏",
+    "notes":  "2.0.6-2612：预览画布尺寸对齐 1.38；不同分辨率源/目标测试通过（等比适配不拉伸）",
     "versionCode":  20006,
     "versionName":  "2.0.6-2612",
     "rel":  10
