@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.90.apk",
-    "versionCode":  90,
-    "versionName":  "1.90",
-    "notes":  "手机选图直接打开相册 App（全屏）；平板/多选用系统照片选择器"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.91.apk",
+    "versionCode":  91,
+    "versionName":  "1.91",
+    "notes":  "胶囊新增动画计算中提示；预设码可系统分享（微信/QQ）实现零账号跨设备"
 }
