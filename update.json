@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.92.apk",
-    "versionCode":  92,
-    "versionName":  "1.92",
-    "notes":  "退出弹窗点空白取消；胶囊动画计算中；预设码系统分享"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.93.apk",
+    "versionCode":  93,
+    "versionName":  "1.93",
+    "notes":  "更新可直跳最新版；首次安装会引导开启未知来源并自动继续"
 }
