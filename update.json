@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.68.apk",
-    "versionCode":  68,
-    "versionName":  "1.68",
-    "notes":  "1. 去掉全屏导出遮罩（改用胶囊）\n2. 左下角箭头常驻，单点展开/收回\n3. 移动端性能优化：无毛玻璃、特效播放降帧"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.69.apk",
+    "versionCode":  69,
+    "versionName":  "1.69",
+    "notes":  "1. 检查更新统一走原生中心（去重复）\n2. 下载提示进胶囊\n3. 预览区单击展开/收起控件、双击暂停特效播放"
 }
