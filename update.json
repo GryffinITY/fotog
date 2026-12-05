@@ -1,6 +1,6 @@
 {
     "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_latest.apk",
-    "versionCode":  78,
-    "versionName":  "1.78",
-    "notes":  "网页/桌面端播放时保持满分辨率，预览不再缩放跳动"
+    "versionCode":  79,
+    "versionName":  "1.79",
+    "notes":  "全新外壳：更新不再有原生黑框，点立即更新→静默下载（胶囊进度）→系统安装器"
 }
