@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.89.apk",
-    "versionCode":  89,
-    "versionName":  "1.89",
-    "notes":  "明度滑杆松手才全局换色；选图优先打开系统相册；补充媒体权限"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.90.apk",
+    "versionCode":  90,
+    "versionName":  "1.90",
+    "notes":  "手机选图直接打开相册 App（全屏）；平板/多选用系统照片选择器"
 }
