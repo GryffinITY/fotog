@@ -1,0 +1,7 @@
+{
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.0-2612-r6.apk",
+    "notes":  "2.0.0-2612：修复网页初始画幅与手机拉伸（等比尺寸+约束感知）；开屏版本号同步；信息栏滚播；双击还原全部；浅色主题",
+    "versionCode":  20000,
+    "versionName":  "2.0.0-2612",
+    "rel":  3
+}
