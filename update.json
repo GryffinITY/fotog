@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.70.apk",
-    "versionCode":  70,
-    "versionName":  "1.70",
-    "notes":  "清单改为 @latest，更新推送恢复"
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v1.71.apk",
+    "versionCode":  71,
+    "versionName":  "1.71",
+    "notes":  "清单线路改为 gh-proxy / ghfast（国内直连）；APK 走 jsDelivr"
 }
