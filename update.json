@@ -1,0 +1,6 @@
+{
+    "apkUrl":  "https://github.com/GryffinITY/fotog/releases/download/v1.62/FOToG_v1.62.apk",
+    "versionCode":  62,
+    "versionName":  "1.62",
+    "notes":  "1. 新增检查更新推送：启动自动检查、应用内横幅、一键更新\n2. 色盘拖动不再卡顿\n3. 缩放条并入播放控件\n4. 六类按钮紧凑化"
+}
