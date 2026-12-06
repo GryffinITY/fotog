@@ -1,7 +1,1 @@
-{
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.3.0-2612.apk",
-    "notes":  "2.3.0-2612：批次2/3原型——Aero/砼核/梦核/等高线/热成像/CMYK分版/莫尔双网格/万花筒/红蓝立体/龟裂",
-    "versionCode":  20300,
-    "versionName":  "2.3.0-2612",
-    "rel":  17
-}
+{"versionCode": 20200, "versionName": "2.2.0-2612", "rel": 16, "apkUrl": "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.2.0-2612.apk", "notes": "2.2.0-2612"}
