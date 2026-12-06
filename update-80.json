@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.7-2612.apk",
-    "notes":  "2.0.7-2612：画布始终铺满预览区、等比不变形、尺寸不随播放变化",
-    "versionCode":  20007,
-    "versionName":  "2.0.7-2612",
-    "rel":  11
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.8-2612.apk",
+    "notes":  "2.0.8-2612：新增「印刷/版画」——排线版画、木刻套色、Riso 专色叠印",
+    "versionCode":  20008,
+    "versionName":  "2.0.8-2612",
+    "rel":  12
 }
