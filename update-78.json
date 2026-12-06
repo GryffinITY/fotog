@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.1.0-2612.apk",
-    "notes":  "2.1.0-2612：版画/木刻/Riso 并入工艺组（受总开关与随机控制）；工程化分段源码；启动分帧与异步解码",
-    "versionCode":  20100,
-    "versionName":  "2.1.0-2612",
-    "rel":  14
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.1.1-2612.apk",
+    "notes":  "2.1.1-2612：修复更新探测（APP_REL 未随版本递增）；版画并入工艺；工程化分段",
+    "versionCode":  20101,
+    "versionName":  "2.1.1-2612",
+    "rel":  15
 }
