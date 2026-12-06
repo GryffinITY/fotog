@@ -1,1 +1,7 @@
-{"versionCode": 20200, "versionName": "2.2.0-2612", "rel": 16, "apkUrl": "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.2.0-2612.apk", "notes": "2.2.0-2612"}
+{
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.3.0-2612.apk",
+    "notes":  "2.3.0-2612：新增 LED/蓝晒/走版/灰尘划痕；实验效果 10 项；说明弹窗更新日志；文字自动滚动",
+    "versionCode":  20300,
+    "versionName":  "2.3.0-2612",
+    "rel":  17
+}
