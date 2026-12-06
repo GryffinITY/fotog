@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.0.7-2612.apk",
-    "notes":  "2.0.7-2612：画布始终铺满预览区、等比不变形、尺寸不随播放变化",
-    "versionCode":  20007,
-    "versionName":  "2.0.7-2612",
-    "rel":  11
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.1.1-2612.apk",
+    "notes":  "2.1.1-2612：修复更新探测（APP_REL 未随版本递增）；版画并入工艺；工程化分段",
+    "versionCode":  20101,
+    "versionName":  "2.1.1-2612",
+    "rel":  15
 }
