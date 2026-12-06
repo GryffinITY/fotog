@@ -1,0 +1,7 @@
+{
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.2.0-2612.apk",
+    "notes":  "2.2.0-2612：新增 LED点阵/蓝晒/印刷走版/胶片灰尘划痕（像素块因与采样密度重复已删除）",
+    "versionCode":  20200,
+    "versionName":  "2.2.0-2612",
+    "rel":  16
+}
