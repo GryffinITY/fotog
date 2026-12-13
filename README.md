@@ -1,2 +1,1 @@
-# fotog
-FOToG update manifest + APK releases
+FOToG 2.3.2-2612
