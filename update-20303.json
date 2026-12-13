@@ -1,7 +1,7 @@
 {
-    "notes":  "2.3.2-2612：全屏预览整屏不拉伸；缩放 100%~800% 且拖动有边界；新增还原画幅键；比例/信息合并一条并淡入淡出；浅色模式可读性全面修复；取消完整/填满切换；图像槽拖拽升级（长按+标签切栏）；若干画幅/会话修复",
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.3.2-2612.apk",
-    "versionCode":  20302,
-    "versionName":  "2.3.2-2612",
-    "rel":  21
+    "notes":  "2.3.3-2612：全屏预览整屏不拉伸；缩放 100%~800% 且拖动有边界；新增还原画幅键；比例/信息合并一条并淡入淡出；浅色模式可读性全面修复；取消完整/填满切换；图像槽拖拽升级；预设记忆旧版本码兼容；若干画幅/会话修复",
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.3.3-2612.apk",
+    "versionCode":  20303,
+    "versionName":  "2.3.3-2612",
+    "rel":  22
 }
