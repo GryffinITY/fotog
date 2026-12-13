@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.3.0-2612.apk",
-    "notes":  "2.3.0-2612：新增 LED/蓝晒/走版/灰尘划痕；实验效果 10 项；说明弹窗更新日志；文字自动滚动",
-    "versionCode":  20300,
-    "versionName":  "2.3.0-2612",
-    "rel":  17
+    "notes":  "2.3.2-2612：全屏预览整屏不拉伸；缩放 100%~800% 且拖动有边界；新增还原画幅键；比例/信息合并一条并淡入淡出；浅色模式可读性全面修复；取消完整/填满切换；图像槽拖拽升级（长按+标签切栏）；若干画幅/会话修复",
+    "apkUrl":  "https://cdn.jsdelivr.net/gh/GryffinITY/fotog@main/FOToG_v2.3.2-2612.apk",
+    "versionCode":  20302,
+    "versionName":  "2.3.2-2612",
+    "rel":  21
 }
